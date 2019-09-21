@@ -9,4 +9,6 @@ You may receive a confirmation email after that.
 To be able to have the complete IntelliJ IDEA Ultimate Java IDE, you must have a valid license. JetBrains provides students with free licensing. 
 First fill out **[this form](https://www.jetbrains.com/shop/eform/students)**.
 
-Once you're on the webpage, make sure you have the _UNIVERSITY EMAIL ADDRESS_ selected. Now fill out the form.
+Once you're on the webpage, make sure you have the _UNIVERSITY EMAIL ADDRESS_ selected. Now fill out the form. After that it should read on the webpage something like _You will receive an email._
+So now you can head over to your institutional email inbox and look for an email like this:
+![Email](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/email.png)
