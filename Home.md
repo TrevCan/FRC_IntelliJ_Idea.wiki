@@ -12,3 +12,6 @@ First fill out **[this form](https://www.jetbrains.com/shop/eform/students)**.
 Once you're on the webpage, make sure you have the _UNIVERSITY EMAIL ADDRESS_ selected. Now fill out the form. After that it should read on the webpage something like _You will receive an email._
 So now you can head over to your institutional email inbox and look for an email like this:
 ![Email](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/email.png)
+
+Click on the **Confirm Request** link and now you should see this:
+![licenses](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/license.png)
