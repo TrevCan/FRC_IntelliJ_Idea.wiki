@@ -3,3 +3,4 @@ This guide will show you how to properly install all the needed libraries, tools
 # Downloading IntelliJ IDEA Ultimate
 ### 1. Creating an account
 You will first have to create an account with your institutional email. **[Click here to open the JetBrains account creation website](https://account.jetbrains.com/login)**
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
