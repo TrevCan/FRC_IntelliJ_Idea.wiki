@@ -15,3 +15,6 @@ So now you can head over to your institutional email inbox and look for an email
 
 Click on the **Confirm Request** link and now you should see this:
 ![licenses](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/license.png)
+### 3. Installing IntelliJ IDEA Ultimate
+Now, head over [here](https://www.jetbrains.com/idea/download/#section=windows) and select your preferred platform and click on **DOWNLOAD**
+![Email](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/download.png)
