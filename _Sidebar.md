@@ -1,2 +1,2 @@
-[Downloading IntelliJ IDEA Ultimate](Downloading-IntelliJ-IDEA-ULTIMATE
+[Downloading and Installing IntelliJ IDEA Ultimate](Downloading-IntelliJ-IDEA-ULTIMATE
 )
