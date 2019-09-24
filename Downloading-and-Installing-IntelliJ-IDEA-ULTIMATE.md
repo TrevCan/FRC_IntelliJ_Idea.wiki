@@ -17,3 +17,26 @@ Click on the **Confirm Request** link and now you should see this:
 ### 3. Installing IntelliJ IDEA Ultimate
 Now, head over [here](https://www.jetbrains.com/idea/download/#section=windows) and select your preferred platform and click on **DOWNLOAD**
 ![Email](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/download.png)
+
+After downloading and running the installation setup, click on _**Finish**_
+
+![step1](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step1.png)
+
+Now proceed to look for **IntelliJ IDEA Ultimate** in your applications and open it. Here are the basic configurations:
+
+![step2](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step2.png)
+
+![step3](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step3.png)
+
+![step4](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step4.png)
+
+![step5](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step5.png)
+
+
+It is **recommended that you install the IDE Features Trainer.**
+
+![step6](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step6.png)
+
+Log in with your username (or email) and password.
+
+![step7](https://raw.github.com/trevcan/FRC_IntelliJ_Idea/master/webpage/resources/step7.png)
